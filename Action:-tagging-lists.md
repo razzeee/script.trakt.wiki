@@ -56,5 +56,19 @@ Here is a sample keyboard setting for all function, you can set them up how ever
 </keymap>
 ```
 
+## Screenshots
+
+itemlists dialog:
+![image](https://dl.dropboxusercontent.com/u/27564633/trakt.tv-tags-ss03.png)
+
+managelists dialog, showing your trakt.tv lists.
+![image](https://dl.dropboxusercontent.com/u/27564633/trakt.tv-tags-ss04.png)
+
+managelists dialog, showing movie/tv show selection, and parent folder, and editing options.
+![image](https://dl.dropboxusercontent.com/u/27564633/trakt.tv-tags-ss09.png)
+
+managelists dialog, showing your movies, with the ability to toggle selection for addition/removal from list.
+![image](https://dl.dropboxusercontent.com/u/27564633/trakt.tv-tags-ss06.png)
+
 ## Original Pull Request
 https://github.com/rectifyer/script.trakt/pull/120
