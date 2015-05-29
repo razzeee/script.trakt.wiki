@@ -8,7 +8,6 @@ This addon offers several script actions that can be called by skins or a custom
 * [[Action: togglewatched]]
 * [[Action: sync]]
 * [[Action: contextmenu]]
-
 * [[Action: tagging lists]]
 
 ##How third party addons can provide ids for improved scrobble/rating
