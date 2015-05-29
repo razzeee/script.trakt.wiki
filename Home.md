@@ -13,4 +13,4 @@ This addon offers several script actions that can be called by skins or a custom
 
 ##How third party addons can provide ids for improved scrobble/rating
 
-* [[Action: Providing id's to facilitate scrobbling]]
+* [[Providing id's to facilitate scrobbling]]
