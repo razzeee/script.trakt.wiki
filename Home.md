@@ -7,6 +7,7 @@ This addon offers several script actions that can be called by skins or a custom
 * [[Action: rate]]
 * [[Action: togglewatched]]
 * [[Action: sync]]
+* [[Action: addtowatchlist]]
 * [[Action: contextmenu]]
 * [[Action: tagging lists]]
 
