@@ -10,7 +10,7 @@ RunScript(script.trakt,action=togglewatched)
 ## Information:
 This new action, will ever only work on library items, consider it an extension of the sync features of the trakt script.
 
-Best usage for this, would be to add the following to your keyboard.xml
+Best usage for this, would be to add the following to your keyboard.xml or via an context addon.
 ```
 <keymap>
   <MyVideoLibrary>
@@ -24,7 +24,7 @@ This will override Kodi's default action for W causing a ToggleWatched in the vi
 
 This works on all levels of the video library, movie, show, seasons, and episodes.
 
-When an item or items are successfully marked as watched, a notification will popup indicating this, this can be toggled on/off via a setting.
+When an item or items are successfully marked as watched, a notification will popup indicating this.
 
 ## How it works
 - For movies and episodes, it gets the item's playcount and other relevant data.
